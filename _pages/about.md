@@ -470,36 +470,30 @@ redirect_from:
     </div>
 
     <div class="entry">
-    - <strong>EHRForge: A Reproducible Workflow for Constructing an Evidence-Grounded Synthetic Temporal QA Benchmark from Longitudinal Clinical Notes</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="https://alta2025.alta.asn.au/assets/papers/8.pdf" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]
-    <br>Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, and Ming Liu<br>
-    <em>Under review</em>
-    </div>  
-
-    <div class="entry">
-    - <strong>Enhancing Temporal Knowledge Graph Reasoning by Incorporating Transformer Hawkes Process and Temporal Logic Rules in the Representation Learning Framework</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    - <strong>Enhancing Temporal Knowledge Graph Reasoning by Incorporating Transformer Hawkes Process and Temporal Logic Rules in the Representation Learning</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Zhuping Ding, <strong>Yongpan Sheng</strong>*, Lirong He, and Ming Liu<br>
     <em>The 22nd International Conference on Advanced Data Mining and Applications (ADMA 2026), Hong Kong, China, November 13th-15th, 2026</em>
     <span class="ccf-badge">CCF-C类会议</span>
     </div>
 
     <div class="entry">
-    - <strong>HECDSC-TKGR: Enhancing Temporal Knowledge Graph Reasoning through Jointly Modeling of Historical Event Context and Query‑Oriented Dynamic Subgraph Context</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    - <strong>HECDSC: Enhancing Temporal Knowledge Graph Reasoning through Joint Modeling of Historical Event Context and Query-Oriented Dynamic Subgraph Context</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Lingfang Chen, <strong>Yongpan Sheng</strong>*, Hongyan Ouyang, Lirong He, and Ming Liu<br>
     <em>The 33rd International Conference on Neural Information Processing (ICONIP 2026), Melbourne, Australia, November 23rd-27th, 2026</em>
     <span class="ccf-badge">CCF-C类会议</span>
     </div>
 
     <div class="entry">
+    - <strong>EHRForge: A Reproducible Workflow for Constructing an Evidence-Grounded Synthetic Temporal QA Benchmark from Longitudinal Clinical Notes</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="https://alta2025.alta.asn.au/assets/papers/8.pdf" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]
+    <br>Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, and Ming Liu<br>
+    <em>Under review</em>
+    </div>  
+
+    <div class="entry">
     - <strong>Nutri20K: A Nutrition-Centric Question Answering Dataset for Personalized Recipe Generation</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Yiting Wang, <strong>Yongpan Sheng</strong>*, Tangyunzhi Jiang, and Yan Zhang<br>
     <em>The 23rd CCF China Conference on Web Information Systems and Applications (WISA 2026).  Kunming, Yunnan, China, August 7-9, 2026</em>
     <span class="ccf-badge">CCF-C类会议</span>
-    </div>
-
-    <div class="entry">
-    - <strong>TemporalEHR-QA: A Benchmark for Temporally Grounded Question Answering over Longitudinal Clinical Notes</strong> [<strong><a href="https://openreview.net/forum?id=OzLtC2oOsg#discussion" target="_blank">Link</a></strong>][<strong><a href="https://openreview.net/forum?id=OzLtC2oOsg#discussion" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, Rongsheng Li, and Ming Liu*<br>
-    <em>Under review</em>
     </div>
 
     <div class="entry">
@@ -510,7 +504,7 @@ redirect_from:
     </div>
 
     <div class="entry">
-    - <strong>Integrating Emoji Analysis: A Novel Suicide Risk Detection Framework via Jointly Modeling of Emoji-Enhanced Long-Term and Dynamic Short-Term Emotional Contexts in Understanding Users’ Posts</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    - <strong>Integrating Emoji Analysis: A Novel Suicide Risk Detection Framework via Joint Modeling of Emoji-Enhanced Long-Term and Dynamic Short-Term Emotional Contexts in Understanding Users’ Posts</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Xingliang Wang (大三), <strong>Yongpan Sheng</strong>*, Haobo Zhang, Qiuyue Fan, and Xiangwei Lai<br>
     <em>The 8th International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems (BlockSys). Chengdu, China, July 29-31, 2026</em>
     <span class="ccf-badge">CCF-C类会议</span>
