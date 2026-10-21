@@ -356,18 +356,6 @@ redirect_from:
     </div>
 
     <div class="entry">
-    - <strong>Retrieval-Augmented Evidence Reranking for Temporal Knowledge Graph Reasoning</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Lizhu Xiong, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
-    <em>Under review</em>
-    </div>
-
-    <div class="entry">
-    - <strong>Uncertainty-Aware Knowledge Graph Representation Learning via BERT Enhancement and Clustering-Driven Knowledge Compensation</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Yujie Song, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
-    <em>Under review</em>
-    </div>
-
-    <div class="entry">
     - <strong>PerRec. </strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Lingfang Chen, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
     <em>Under review</em>
@@ -390,8 +378,14 @@ redirect_from:
     <strong>Yongpan Sheng</strong>*, and Lirong He<br>
     <em>The 4th Workshop on Knowledge Graphs and Model-driven Systems Engineering</em>
     </div>
-    
+
     <div class="entry">
+    - <strong>Evaluating Understanding and Relation Extraction Capability of Large Language Models: A Case Study on Chinese Agricultural-Aware Datasets</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Sha Hu, Jianglin Dai, Lirong He, Hui Zhang, and <strong>Yongpan Sheng</strong>*<br>
+    <em>Under review</em>
+    </div> -->
+    
+<!--     <div class="entry">
     - <strong>A Rigorously Designed Framework for Legal Hallucination Classification and Evaluation in Large Language Models: A Contradiction Perspective</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     Jiajian Dai, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
     <em>Under review</em>
@@ -401,24 +395,36 @@ redirect_from:
     Lirong He, <strong>Yongpan Sheng</strong>*, Hekai Zhang, and Meng Chen<br>
     <em>Entropy (Entropy)</em>
     </div>
-    </div>-->
+    </div> -->
 
 <!--     <div class="entry">
-    - <strong>Evaluating Understanding and Relation Extraction Capability of Large Language Models: A Case Study on Chinese Agricultural-Aware Datasets</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Sha Hu, Jianglin Dai, Lirong He, Hui Zhang, and <strong>Yongpan Sheng</strong>*<br>
+    - <strong>Uncertainty-Aware Knowledge Graph Representation Learning via and Clustering-Driven Knowledge Compensation</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Yujie Song, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
+    <em>Under review</em>
+    </div>
+
+    <div class="entry">
+    - <strong>Retrieval-Augmented Evidence Reranking for Temporal Knowledge Graph Reasoning</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Lizhu Xiong, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
     <em>Under review</em>
     </div> -->
+
+    <div class="entry">
+    - <strong>Multi-View Contrastive Clustering via Cross-View Meta-Cluster Alignment for Explainable Educational Applications</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Tao Xie, Jiazhen Yu, Fan Sun, <strong>Yongpan Sheng</strong>, and Geping Liu<br>
+    <em>Arxiv</em>
+    </div>
+
+    <div class="entry">
+    - <strong>Multi-view Attention Fusion of Heterogeneous Hypergraph with Dynamic Behavioral Profiling for Personalized Learning Resource Recommendation</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Tao Xie, Yan Li, <strong>Yongpan Sheng</strong>, and Jian Liao<br> 
+    <em>Under review</em>
+    </div>
 
     <div class="entry">
     - <strong>Special Issue of Information Network Mining and Applications</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
     <strong>Yongpan Sheng</strong>, Hao Wang, and Yixiang Fang<br>
     <em>Arxiv</em>
-    </div>
-
-    <div class="entry">
-    - <strong>PR-Generator: An End-To-End Framework Fusing Historical User Preferences for Personalized Recipe Generation with Advanced Decoder Design and Supervised Contrastive Learning</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Yingnan Wang, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
-    <em>Under review</em>
     </div>
 
     <div class="entry">
@@ -428,14 +434,14 @@ redirect_from:
     </div>
 
     <div class="entry">
-    - <strong>Multi-View Contrastive Clustering via Cross-View Meta-Cluster Alignment for Explainable Educational Applications</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Tao Xie, Jiazhen Yu, Fan Sun, <strong>Yongpan Sheng</strong>, and Geping Liu<br>
-    <em>Arxiv</em>
+    - <strong>Temporal Knowledge Graph Completion by Modeling Transitivity with Relation Rules in Knowledge Graph Embedding</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Lizhu Xiong, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
+    <em>Under review</em>
     </div>
 
     <div class="entry">
-    - <strong>Temporal Knowledge Graph Completion by Modeling Transitivity with Relation Rules in Knowledge Graph Embedding</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Lizhu Xiong, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
+    - <strong>PR-Generator: An End-To-End Framework Fusing Historical User Preferences for Personalized Recipe Generation with Advanced Decoder Design and Supervised Contrastive Learning</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
+    Yingnan Wang, <strong>Yongpan Sheng</strong>*, and Lirong He<br>
     <em>Under review</em>
     </div>
 
@@ -478,14 +484,14 @@ redirect_from:
 
     <div class="entry">
     - <strong>HECDSC: Enhancing Temporal Knowledge Graph Reasoning through Joint Modeling of Historical Event Context and Query-Oriented Dynamic Subgraph Context</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Lingfang Chen, <strong>Yongpan Sheng</strong>*, Hongyan Ouyang, Lirong He, and Ming Liu<br>
+    Lingfang Chen, <strong>Yongpan Sheng</strong>*, Lirong He, and Ming Liu<br>
     <em>The 33rd International Conference on Neural Information Processing (ICONIP 2026), Melbourne, Australia, November 23rd-27th, 2026</em>
     <span class="ccf-badge">CCF-C类会议</span>
     </div>
 
     <div class="entry">
     - <strong>EHRForge: A Reproducible Workflow for Constructing an Evidence-Grounded Synthetic Temporal QA Benchmark from Longitudinal Clinical Notes</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="https://alta2025.alta.asn.au/assets/papers/8.pdf" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]
-    <br>Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, and Ming Liu<br>
+    <br>Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, and Ming Liu*<br>
     <em>Computers</em><span class="cas-badge">中科院三区期刊</span>
     </div>  
 
@@ -523,11 +529,6 @@ redirect_from:
     <span class="cas-badge">中科院二区期刊</span>
     </div>
 
-    <div class="entry">
-    - <strong>Multi-view Attention Fusion of Heterogeneous Hypergraph with Dynamic Behavioral Profiling for Personalized Learning Resource Recommendation</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="#" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]<br>
-    Tao Xie, Yan Li, <strong>Yongpan Sheng</strong>, and Jian Liao<br> 
-    <em>Under review</em>
-    </div>
 
 <!-- 2025 -->
     <strong>2025</strong>
