@@ -486,7 +486,7 @@ redirect_from:
     <div class="entry">
     - <strong>EHRForge: A Reproducible Workflow for Constructing an Evidence-Grounded Synthetic Temporal QA Benchmark from Longitudinal Clinical Notes</strong> [<strong><a href="#" target="_blank">Link</a></strong>][<strong><a href="https://alta2025.alta.asn.au/assets/papers/8.pdf" target="_blank">PDF</a></strong>][<strong><a href="#" target="_blank">BIB</a></strong>]
     <br>Quang An Quoc Tran, Huy Quoc To, <strong>Yongpan Sheng</strong>, and Ming Liu<br>
-    <em>Under review</em>
+    <em>Computers</em><span class="cas-badge">中科院三区期刊</span>
     </div>  
 
     <div class="entry">
